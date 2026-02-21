@@ -1,0 +1,16 @@
+{
+  "workers": [
+    {
+      "ip": "192.168.1.101",
+      "name": "laptop-1",
+      "capabilities": ["ollama", "tts"],
+      "enabled": true
+    },
+    {
+      "ip": "192.168.1.102",
+      "name": "desktop-1",
+      "capabilities": ["comfyui", "whisper"],
+      "enabled": true
+    }
+  ]
+}

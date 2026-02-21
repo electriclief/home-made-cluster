@@ -1,0 +1,13 @@
+{
+  "name": "qwen-pipeline",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "bun run server/index.ts",
+    "dev": "bun --watch run server/index.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
